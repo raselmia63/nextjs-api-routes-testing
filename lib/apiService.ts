@@ -1,7 +1,8 @@
 
 
 export async function getPosts(){
-    const res = await fetch('http://localhost:3000/api/posts');
+    const res = await fetch(process.env.PLACEHOLDER_API_POSTS);
     const data = await res.json();
     return data;
+
 }
